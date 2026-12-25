@@ -1,3 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
 <dict>
 	<key>CommonPeripheralDSP</key>
 	<array>
@@ -176,6 +179,10 @@
 									<key>VolumeInputAmp</key>
 									<false/>
 								</dict>
+								<key>MaximumSampleRate</key>
+								<integer>96000</integer>
+								<key>MinimumSampleRate</key>
+								<integer>48000</integer>
 								<key>NodeID</key>
 								<integer>20</integer>
 							</dict>
@@ -225,6 +232,10 @@
 									<key>VolumeInputAmp</key>
 									<false/>
 								</dict>
+								<key>MaximumSampleRate</key>
+								<integer>96000</integer>
+								<key>MinimumSampleRate</key>
+								<integer>48000</integer>
 								<key>NodeID</key>
 								<integer>23</integer>
 							</dict>
@@ -274,6 +285,10 @@
 									<key>VolumeInputAmp</key>
 									<false/>
 								</dict>
+								<key>MaximumSampleRate</key>
+								<integer>96000</integer>
+								<key>MinimumSampleRate</key>
+								<integer>48000</integer>
 								<key>NodeID</key>
 								<integer>33</integer>
 							</dict>
@@ -316,3 +331,4 @@
 		</dict>
 	</array>
 </dict>
+</plist>
